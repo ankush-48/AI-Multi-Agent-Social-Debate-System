@@ -6,7 +6,7 @@ from contextlib import closing
 from pathlib import Path
 from typing import TypedDict
 from urllib.parse import urlencode
-from urllib.request import urlopen
+from urllib.request import Request, urlopen
 
 TOPIC = "Should junior developers use AI coding assistants?"
 NAMES = {"Bot_A": "Technologist", "Bot_B": "Privacy advocate", "Bot_C": "Investor"}
@@ -23,7 +23,10 @@ SCRIPT = [
 def research(topic):
     """Return Wikipedia search leads, never invented citations."""
     query = urlencode(dict(action="opensearch", search=topic, limit=3, format="json"))
-    with urlopen("https://en.wikipedia.org/w/api.php?" + query, timeout=6) as response:
+    request = Request("https://en.wikipedia.org/w/api.php?" + query, headers={
+        "User-Agent": "DebateStudio/1.0 (https://github.com/ankush-48/AI-Multi-Agent-Social-Debate-System)"
+    })
+    with urlopen(request, timeout=8) as response:
         _, titles, _, urls = json.load(response)
     return [{"title": t, "url": u} for t, u in zip(titles, urls)
             if u.startswith("https://en.wikipedia.org/wiki/")]
