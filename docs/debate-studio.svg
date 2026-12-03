@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<title>Debate Studio — three perspectives on one motion</title>
+<rect width="1200" height="320" rx="22" fill="#103c36"/>
+<g font-family="Arial, sans-serif">
+<text x="60" y="69" fill="#b2e5c0" font-size="17" font-weight="bold" letter-spacing="4">AI MULTI-AGENT SOCIAL DEBATE SYSTEM</text>
+<text x="54" y="176" font-family="Georgia,serif" font-size="96" fill="#fcf8ea">Debate Studio</text>
+<text x="60" y="243" fill="#e1eee6" font-size="26">One motion. Three perspectives. Up to nine arguments.</text>
+<g transform="translate(785 39)"><path d="M16 0H265Q281 0 281 16V44Q281 60 265 60H44L22 75V60H16Q0 60 0 44V16Q0 0 16 0Z" fill="#b7e7c6"/><circle cx="31" cy="30" r="9" fill="#103c36"/><text x="56" y="38" fill="#103c36" font-weight="bold" font-size="22">Technologist</text></g><g transform="translate(854 124)"><path d="M16 0H265Q281 0 281 16V44Q281 60 265 60H44L22 75V60H16Q0 60 0 44V16Q0 0 16 0Z" fill="#ffdb99"/><circle cx="31" cy="30" r="9" fill="#103c36"/><text x="56" y="38" fill="#103c36" font-weight="bold" font-size="22">Privacy advocate</text></g><g transform="translate(760 209)"><path d="M16 0H265Q281 0 281 16V44Q281 60 265 60H44L22 75V60H16Q0 60 0 44V16Q0 0 16 0Z" fill="#e6dbff"/><circle cx="31" cy="30" r="9" fill="#103c36"/><text x="56" y="38" fill="#103c36" font-weight="bold" font-size="22">Investor</text></g>
+</g></svg>
