@@ -1,5 +1,7 @@
 # AI Multi-Agent Social Debate System
 
+[**Open the public demo ↗**](https://ankush48-social-debate.vercel.app) · Explore the six-turn replay or generate three replies in a browser with an installed LanguageModel API model. The hosted edition runs independently of the Python backend.
+
 **Debate Studio** lets a technologist, a privacy advocate and an investor debate one motion over one to three rounds. Each speaker sees the previous response and up to two earlier arguments ranked by word overlap with the motion and latest reply.
 
 ### Try the example
@@ -41,3 +43,7 @@ The app opens with the scripted example. For live generation set GROQ_API_KEY in
 Use locally with one user. Saved transcripts share a database in the user's home directory. Live runs send the motion, selected context and search leads to Groq. Search keywords go to Wikipedia. Avoid sensitive content. Model responses are opinions and can be inaccurate. Prompt instructions cannot guarantee resistance to manipulation. Memory retrieval operates within one run only.
 
 The original phase1_router.py, phase2_langgraph.py and phase3_rag.py remain standalone experiments. Studio reuses phase one's router and replaces the mock research and single-reply demos with a new debate loop.
+
+### Verification
+
+After installing the studio requirements, run `python -m unittest -v test_debate test_studio` for the offline suite. Run `python smoke.py` to check Wikipedia and FAISS. With GROQ_API_KEY configured, `python smoke.py --groq` additionally generates three live replies using your quota.
