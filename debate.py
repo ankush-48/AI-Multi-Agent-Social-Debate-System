@@ -86,7 +86,7 @@ def live(topic, rounds, keywords=""):
     ranking = route_post_to_bots(topic, threshold=-2)
     order = [r["bot_id"] for r in ranking]
     sources = research(keywords) if keywords.strip() else []
-    model = ChatGroq(model=os.getenv("GROQ_MODEL", "llama-3.1-8b-instant"),
+    model = ChatGroq(model=os.getenv("GROQ_MODEL", "openai/gpt-oss-20b"),
                      timeout=30, max_retries=1).with_structured_output(Reply)
 
     def respond(actor, data):
