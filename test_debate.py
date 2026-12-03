@@ -43,4 +43,4 @@ class DebateTests(unittest.TestCase):
         get.return_value.__enter__.return_value = response
         response.read.return_value = b'["x",["A","B"],[],["https://en.wikipedia.org/wiki/A","invalid"]]'
         self.assertEqual(len(d.research("a & b")), 1)
-        self.assertIn("a+%26+b", get.call_args.args[0])
+        self.assertIn("a+%26+b", get.call_args.args[0].full_url)
